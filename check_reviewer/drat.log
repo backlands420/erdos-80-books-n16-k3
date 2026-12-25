@@ -1,0 +1,15 @@
+s VERIFIED
+D=15 solve rc=20 0s check 4s
+s VERIFIED
+D=14 solve rc=20 1s check 6s
+s VERIFIED
+D=13 solve rc=20 5s check 13s
+cube D9_706 D=9 g6=HCQf@pS solve rc=20 71s check 108s s VERIFIED
+cube D9_707 D=9 g6=HCQf@o[ solve rc=20 75s check 112s s VERIFIED
+cube D9_669 D=9 g6=H?ovE_w solve rc=20 49s check 73s s VERIFIED
+cube D9_636 D=9 g6=H?`vAqo solve rc=20 62s check 75s s VERIFIED
+cube D10_2226 D=10 g6=I?bFB_wF? solve rc=20 3s check 3s s VERIFIED
+cube D10_1350 D=10 g6=I?Bcu`gM? solve rc=20 3s check 4s s VERIFIED
+cube D11_333 D=11 g6=J??CE@_F@c? solve rc=20 0s check 1s s VERIFIED
+cube D9_0 D=9 g6=H??CB?[ solve rc=20 1s check 1s s VERIFIED
+D=12 solve rc=20 419s check 747s 
